@@ -107,5 +107,27 @@ Bilgisayar Mühendisliği
 GitHub: [ElifGoregen](https://github.com/ElifGoregen)
 
 ---
+## Ekran Görüntüleri
+
+### Ana Sayfa
+![Ana Sayfa](ss/ana-sayfa.jpeg)
+
+### Ürün Detayı
+![Ürün Detayı](ss/ürün-içeriği.jpeg)
+
+### Favoriler
+![Favoriler](ss/favoriler.jpeg)
+
+### Kategoriler
+![Kategoriler](ss/kategoriler.jpeg)
+
+### Filtreleme
+![Filtre](ss/filtre.jpeg)
+
+### Sepet
+![Sepet](ss/sepetim.jpeg)
+
+### Profil
+![Profil](ss/profil.jpeg)
 
 Bu proje, Flutter ve Dart ile mobil uygulama geliştirme becerilerini uygulamalı olarak geliştirmek amacıyla hazırlanmıştır.
