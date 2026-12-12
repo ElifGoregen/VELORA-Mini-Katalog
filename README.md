@@ -1,17 +1,111 @@
-# mini_katalog
+# VELORA – Mini Katalog Uygulaması
 
-A new Flutter project.
+VELORA, Flutter kullanılarak geliştirilmiş modern tasarımlı bir cilt bakım ürünleri katalog uygulamasıdır. Kullanıcılar ürünleri inceleyebilir, arama ve kategori filtreleme işlemleri yapabilir, favorilerine ekleyebilir ve alışveriş sepetlerini yönetebilir.
 
-## Getting Started
+## ✨ Özellikler
 
-This project is a starting point for a Flutter application.
+- **Ürün Kataloğu:** 30 farklı cilt bakım ürününü listeleme.
+- **Ürün Detayları:** Ürün görsellerini, açıklamalarını, kategorilerini ve fiyatlarını görüntüleme.
+- **Arama:** Ürün adına göre arama yapabilme.
+- **Filtreleme ve Sıralama:** Kategorilere göre filtreleme ve ürünleri sıralama.
+- **Favoriler:** Beğenilen ürünleri favorilere ekleme ve kaldırma.
+- **Alışveriş Sepeti:** Ürün ekleme, çıkarma ve adet güncelleme.
+- **Sepet Hesaplama:** Ürün adetlerine göre toplam tutarı hesaplama.
+- **Kullanıcı Profili:** Profil bilgilerini görüntüleme ve düzenleme.
+- **Veri Saklama:** Kullanıcı tercihlerini ve uygulama verilerini yerel olarak saklama.
+- **Modern Arayüz:** Minimal, sade ve kullanıcı dostu tasarım.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Kullanılan Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Material Design
+- JSON
+- SharedPreferences
+- Image Picker
+- Android Studio
+- Visual Studio Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📁 Proje Yapısı
+
+```text
+mini_katalog/
+│
+├── assets/
+│   ├── data/
+│   │   └── products.json
+│   └── images/
+│
+├── lib/
+│   ├── data/
+│   │   └── products.dart
+│   ├── models/
+│   │   └── product.dart
+│   └── main.dart
+│
+├── android/
+├── ios/
+├── web/
+├── windows/
+├── linux/
+├── macos/
+│
+├── pubspec.yaml
+└── README.md
+```
+
+## 🚀 Kurulum
+
+Projeyi bilgisayarınıza indirin:
+
+```bash
+git clone https://github.com/ElifGoregen/VELORA-Mini-Katalog.git
+```
+
+Proje klasörüne girin:
+
+```bash
+cd VELORA-Mini-Katalog
+```
+
+Bağımlılıkları yükleyin:
+
+```bash
+flutter pub get
+```
+
+Uygulamayı çalıştırın:
+
+```bash
+flutter run
+```
+
+## 📱 APK
+
+Android sürümünü çalıştırmak için release APK dosyası oluşturulabilir:
+
+```bash
+flutter build apk --release
+```
+
+Oluşturulan APK dosyası:
+
+`build/app/outputs/flutter-apk/app-release.apk`
+
+## 🖼️ Ekran Görüntüleri
+
+Uygulamaya ait ekran görüntüleri aşağıdaki bölümde paylaşılacaktır.
+
+<!-- Ekran görüntüleri screenshots klasörüne eklendikten sonra buraya yerleştirilecek. -->
+
+## 👩‍💻 Geliştirici
+
+**Elif Goregen**
+
+Bilgisayar Mühendisliği
+
+GitHub: [ElifGoregen](https://github.com/ElifGoregen)
+
+---
+
+Bu proje, Flutter ve Dart ile mobil uygulama geliştirme becerilerini uygulamalı olarak geliştirmek amacıyla hazırlanmıştır.
