@@ -130,4 +130,11 @@ GitHub: [ElifGoregen](https://github.com/ElifGoregen)
 ### Profil
 ![Profil](ss/profil.jpeg)
 
+
+## 🎬 Demo Videosu
+
+VELORA mobil uygulamasının çalışma videosunu aşağıdaki bağlantıdan izleyebilir veya indirebilirsiniz.
+
+[▶ VELORA Uygulama Demo Videosu](demo/velora.mp4)
+
 Bu proje, Flutter ve Dart ile mobil uygulama geliştirme becerilerini uygulamalı olarak geliştirmek amacıyla hazırlanmıştır.
