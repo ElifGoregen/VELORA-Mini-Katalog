@@ -17,8 +17,9 @@ VELORA, Flutter kullanılarak geliştirilmiş modern tasarımlı bir cilt bakım
 
 ## 🛠️ Kullanılan Teknolojiler
 
-- Flutter
-- Dart
+- Flutter 3.50.1 (Stable)
+- Dart 3.14.0
+- DevTools 2.61.0
 - Material Design
 - JSON
 - SharedPreferences
